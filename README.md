@@ -25,7 +25,4 @@ Yêu cầu Android 8.0 trở lên. Đăng nhập bằng tài khoản do quản t
 
 ## Quyền riêng tư
 
-Đây là **phần mềm nội bộ** của đơn vị, không chia sẻ cho bên ngoài. Dữ liệu phản
-ánh và ảnh chỉ gửi tới API nội bộ `1022.22web.org`. Token phiên được mã hoá bằng
-Android Keystore; app không lưu mật khẩu và tắt Android backup. Mã nguồn và khoá
-ký không được công bố.
+Đây là phần mềm nội bộ của đơn vị.
