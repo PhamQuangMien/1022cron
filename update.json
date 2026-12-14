@@ -1,17 +1,19 @@
 {
-  "versionCode": 10,
-  "versionName": "0.2.0",
+  "versionCode": 11,
+  "versionName": "0.2.1",
   "packageId": "vn.tphcm.pakn.field",
-  "artifactName": "PAKN-HienTruong.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.2.0/PAKN-HienTruong.apk",
-  "sha256": "6b2ca2d749507257d4bac8b7f2d799806b6d76fa52bdfed14b07ecbd055049ae",
+  "artifactName": "PAKN-HienTruong-0.2.1.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.2.1/PAKN-HienTruong-0.2.1.apk",
+  "sha256": "bfb8538192acb65581b214c7a5236e3374f0c760338cf6b598c26a7d94eff31b",
   "minSupportedVersionCode": 10,
   "changelog": [
-    "Đổi tên hiển thị thành 1022 TIMC",
-    "Bố cục thẻ phản ánh gọn hơn: vị trí lên đầu, SĐT nổi bật, ảnh đã xử lý chuyển vào khối Đã xử lý",
-    "Phục hồi kiểm tra/tải/cài bản cập nhật từ GitHub Releases",
-    "Tối ưu APK release với R8 + shrinkResources"
+    "Trang chủ bỏ thống kê Phản ánh/Địa bàn và nút Cập nhật hiện trường",
+    "Đổi tiêu đề thành Phản ánh cần được xử lý gấp",
+    "Bỏ tab Đã hoàn tất khỏi thanh điều hướng",
+    "Danh sách Phản ánh mặc định mới nhất trước, thêm sắp xếp DESC/ASC",
+    "Thay icon ứng dụng bằng icon 1022",
+    "Giữ AppUpdater, R8/shrinkResources và các thay đổi thẻ phản ánh 0.2.0"
   ],
-  "migration": "Khoá ký mới: người dùng bản 0.1.8 phải gỡ app trước khi cài 0.2.0.",
+  "migration": "Người dùng bản 0.1.8 phải gỡ app trước khi cài 0.2.x do khoá ký cũ đã mất.",
   "publishedAt": "2026-12-14"
 }
