@@ -1,17 +1,17 @@
 {
-  "versionCode": 13,
-  "versionName": "0.2.3",
+  "versionCode": 14,
+  "versionName": "0.2.4",
   "packageId": "vn.tphcm.pakn.field",
-  "artifactName": "PAKN-HienTruong-0.2.3.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.2.3/PAKN-HienTruong-0.2.3.apk",
-  "sha256": "c77d36b70704e202ae4c57c10ce434161497da97af75305c5e82027380e93d4d",
+  "artifactName": "PAKN-HienTruong-0.2.4.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.2.4/PAKN-HienTruong-0.2.4.apk",
+  "sha256": "553a42eed87c7556c886743fc8cfa129e1fa8bb5156b1aff0a6d99bc1bb76de0",
   "minSupportedVersionCode": 10,
   "changelog": [
-    "Màn đăng nhập dùng biểu trưng TPHCM canh giữa, dòng 1022 TIMC bên dưới",
-    "Giữ thẻ form đầy đủ 0.2.2: ý kiến giám sát, thông tin xử lý, fallback “Chưa có nội dung.”",
-    "Giữ màu mobile navy–blue–aqua–ice–mint–amber",
-    "Giữ các thay đổi 0.2.1: trang chủ gọn, DESC/ASC, icon 1022"
+    "Mở lại Cập nhật xử lý cho tài khoản hiện trường",
+    "Thêm Cập nhật ý kiến cho tài khoản giám sát và admin",
+    "Khôi phục nền navy sau biểu trưng TPHCM ở màn đăng nhập",
+    "Giữ thẻ form đầy đủ, màu navy–blue–aqua và các thay đổi 0.2.1–0.2.3"
   ],
-  "migration": "Người dùng bản 0.1.8 phải gỡ app trước khi cài 0.2.x; bản 0.2.0–0.2.2 cài đè được 0.2.3.",
+  "migration": "Người dùng bản 0.1.8 phải gỡ app trước khi cài 0.2.x; bản 0.2.0–0.2.3 cài đè được 0.2.4. Cần chép mobile/supervision.php và src/SupervisionService.php lên host.",
   "publishedAt": "2026-12-14"
 }
