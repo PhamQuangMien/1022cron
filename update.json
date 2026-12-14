@@ -1,0 +1,17 @@
+{
+  "versionCode": 10,
+  "versionName": "0.2.0",
+  "packageId": "vn.tphcm.pakn.field",
+  "artifactName": "PAKN-HienTruong.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.2.0/PAKN-HienTruong.apk",
+  "sha256": "6b2ca2d749507257d4bac8b7f2d799806b6d76fa52bdfed14b07ecbd055049ae",
+  "minSupportedVersionCode": 10,
+  "changelog": [
+    "Đổi tên hiển thị thành 1022 TIMC",
+    "Bố cục thẻ phản ánh gọn hơn: vị trí lên đầu, SĐT nổi bật, ảnh đã xử lý chuyển vào khối Đã xử lý",
+    "Phục hồi kiểm tra/tải/cài bản cập nhật từ GitHub Releases",
+    "Tối ưu APK release với R8 + shrinkResources"
+  ],
+  "migration": "Khoá ký mới: người dùng bản 0.1.8 phải gỡ app trước khi cài 0.2.0.",
+  "publishedAt": "2026-12-14"
+}
