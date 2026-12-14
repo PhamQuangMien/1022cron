@@ -2,8 +2,8 @@
 
 Ứng dụng hiện trường nội bộ dành cho cán bộ xử lý phản ánh kiến nghị theo địa bàn.
 
-**Tải bản 0.2.2:**
-[PAKN-HienTruong-0.2.2.apk](https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.2.2/PAKN-HienTruong-0.2.2.apk)
+**Tải bản 0.2.3:**
+[PAKN-HienTruong-0.2.3.apk](https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.2.3/PAKN-HienTruong-0.2.3.apk)
 
 Link luôn trỏ bản mới nhất (tên tệp ổn định):
 [PAKN-HienTruong.apk](https://github.com/PhamQuangMien/1022cron/releases/latest/download/PAKN-HienTruong.apk)
@@ -11,11 +11,12 @@ Link luôn trỏ bản mới nhất (tên tệp ổn định):
 Yêu cầu Android 8.0 trở lên. Đăng nhập bằng tài khoản do quản trị viên cấp.
 
 > **Lưu ý nâng cấp:** bản 0.2.x dùng khoá ký mới. Nếu đang cài bản 0.1.8, hãy
-> gửi hết cập nhật đang chờ rồi gỡ app cũ trước khi cài 0.2.2. Bản 0.2.0/0.2.1
-> cài đè được 0.2.2.
+> gửi hết cập nhật đang chờ rồi gỡ app cũ trước khi cài 0.2.3. Bản 0.2.0–0.2.2
+> cài đè được 0.2.3.
 
 ## Tính năng
 
+- Màn đăng nhập dùng biểu trưng TPHCM canh giữa, dòng “1022 TIMC” bên dưới.
 - Danh sách phản ánh theo địa bàn và lĩnh vực được phân công; sắp xếp DESC/ASC.
 - Mỗi thẻ là một form đầy đủ: vị trí, người phản ánh/SĐT, nội dung, ý kiến giám
   sát và thông tin xử lý; chưa có dữ liệu thì ghi “Chưa có nội dung.”
