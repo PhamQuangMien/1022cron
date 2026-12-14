@@ -1,19 +1,18 @@
 {
-  "versionCode": 11,
-  "versionName": "0.2.1",
+  "versionCode": 12,
+  "versionName": "0.2.2",
   "packageId": "vn.tphcm.pakn.field",
-  "artifactName": "PAKN-HienTruong-0.2.1.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.2.1/PAKN-HienTruong-0.2.1.apk",
-  "sha256": "bfb8538192acb65581b214c7a5236e3374f0c760338cf6b598c26a7d94eff31b",
+  "artifactName": "PAKN-HienTruong-0.2.2.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.2.2/PAKN-HienTruong-0.2.2.apk",
+  "sha256": "6578e9e4e444159afdff70ffe07c8b2221d0b137c0e9d66532c317c5b04cfcf9",
   "minSupportedVersionCode": 10,
   "changelog": [
-    "Trang chủ bỏ thống kê Phản ánh/Địa bàn và nút Cập nhật hiện trường",
-    "Đổi tiêu đề thành Phản ánh cần được xử lý gấp",
-    "Bỏ tab Đã hoàn tất khỏi thanh điều hướng",
-    "Danh sách Phản ánh mặc định mới nhất trước, thêm sắp xếp DESC/ASC",
-    "Thay icon ứng dụng bằng icon 1022",
-    "Giữ AppUpdater, R8/shrinkResources và các thay đổi thẻ phản ánh 0.2.0"
+    "Bỏ màn chi tiết; mỗi thẻ danh sách là một form đầy đủ",
+    "Luôn hiển thị Ý kiến của giám sát và Thông tin xử lý; chưa có ghi “Chưa có nội dung.”",
+    "Thẻ được phép xử lý có nút Cập nhật xử lý",
+    "Đổi màu giao diện sang navy–blue–aqua–ice–mint–amber",
+    "Giữ các thay đổi 0.2.1: trang chủ gọn, DESC/ASC, icon 1022"
   ],
-  "migration": "Người dùng bản 0.1.8 phải gỡ app trước khi cài 0.2.x do khoá ký cũ đã mất.",
+  "migration": "Người dùng bản 0.1.8 phải gỡ app trước khi cài 0.2.x; bản 0.2.0/0.2.1 cài đè được 0.2.2.",
   "publishedAt": "2026-12-14"
 }
