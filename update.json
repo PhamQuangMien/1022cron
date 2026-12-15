@@ -1,16 +1,21 @@
 {
-  "versionCode": 15,
-  "versionName": "0.2.5",
+  "versionCode": 16,
+  "versionName": "0.3.0",
   "packageId": "vn.tphcm.pakn.field",
-  "artifactName": "PAKN-HienTruong-0.2.5.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.2.5/PAKN-HienTruong-0.2.5.apk",
-  "sha256": "1d59e5e1799942598ac984af6fba0110c9dfb9bd3ccb05788ddb10009fca939b",
+  "artifactName": "PAKN-HienTruong-0.3.0.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.3.0/PAKN-HienTruong-0.3.0.apk",
+  "sha256": "17c4dbe0ab492fd1528a380870e187eb3c6dc1cc30bf0f5d2fe1f71f1d9f67c4",
   "minSupportedVersionCode": 10,
   "changelog": [
-    "Chạm trực tiếp vào thẻ phản ánh để cập nhật, bỏ hai nút Cập nhật xử lý/Cập nhật ý kiến",
-    "Tài khoản hiện trường mở form xử lý; giám sát/admin mở dialog ý kiến",
-    "Giữ các thay đổi 0.2.4: xử lý hiện trường, ý kiến giám sát/admin, login TPHCM nền navy"
+    "Trang đăng nhập có mục Cập nhật ứng dụng, kiểm tra GitHub không cần máy chủ dữ liệu",
+    "Trang chủ có thống kê Chờ xử lý / Đã hoàn tất / Chờ gửi; mục cần xử lý gấp lấy phản ánh chưa xử lý cũ nhất trước",
+    "Danh sách mới nhất trước; phản ánh đã xử lý được làm mờ, gắn nhãn và xếp sau",
+    "Phản ánh đã hoàn tất dùng một tông xám chìm cho toàn bộ nội dung",
+    "Bỏ sắp xếp DESC/ASC và bộ lọc trạng thái; lọc Mọi lúc / Hôm nay / 3 / 5 / 7 ngày",
+    "Làm nổi bật ý kiến giám sát/admin; thêm nút Gọi người phản ánh",
+    "Xem ảnh toàn màn hình dạng vuốt; quản lý cập nhật chờ gửi",
+    "Giảm bớt các dòng thông báo và giải thích thừa"
   ],
-  "migration": "Người dùng bản 0.1.8 phải gỡ app trước khi cài 0.2.x; bản 0.2.0–0.2.4 cài đè được 0.2.5. Cần chép mobile/supervision.php và src/SupervisionService.php lên host cho ý kiến giám sát/admin.",
-  "publishedAt": "2026-12-14"
+  "migration": "Bản 0.2.0–0.2.5 cài đè được 0.3.0; người dùng 0.1.8 phải gỡ app trước. Cần chép src/RecordService.php lên host để có thống kê, sắp xếp mới và tìm kiếm mở rộng.",
+  "publishedAt": "2026-12-15"
 }
