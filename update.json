@@ -1,21 +1,16 @@
 {
-  "versionCode": 16,
-  "versionName": "0.3.0",
+  "versionCode": 17,
+  "versionName": "0.3.1",
   "packageId": "vn.tphcm.pakn.field",
-  "artifactName": "PAKN-HienTruong-0.3.0.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.3.0/PAKN-HienTruong-0.3.0.apk",
-  "sha256": "17c4dbe0ab492fd1528a380870e187eb3c6dc1cc30bf0f5d2fe1f71f1d9f67c4",
+  "artifactName": "PAKN-HienTruong-0.3.1.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.3.1/PAKN-HienTruong-0.3.1.apk",
+  "sha256": "a24505df1a55435133fbc7da52a5d0b21e207278b3f0c6ab45e1142bb39a9bec",
   "minSupportedVersionCode": 10,
   "changelog": [
-    "Trang đăng nhập có mục Cập nhật ứng dụng, kiểm tra GitHub không cần máy chủ dữ liệu",
-    "Trang chủ có thống kê Chờ xử lý / Đã hoàn tất / Chờ gửi; mục cần xử lý gấp lấy phản ánh chưa xử lý cũ nhất trước",
-    "Danh sách mới nhất trước; phản ánh đã xử lý được làm mờ, gắn nhãn và xếp sau",
-    "Phản ánh đã hoàn tất dùng một tông xám chìm cho toàn bộ nội dung",
-    "Bỏ sắp xếp DESC/ASC và bộ lọc trạng thái; lọc Mọi lúc / Hôm nay / 3 / 5 / 7 ngày",
-    "Làm nổi bật ý kiến giám sát/admin; thêm nút Gọi người phản ánh",
-    "Xem ảnh toàn màn hình dạng vuốt; quản lý cập nhật chờ gửi",
-    "Giảm bớt các dòng thông báo và giải thích thừa"
+    "Phiên đăng nhập chỉ giữ trong bộ nhớ; thoát app mở lại phải đăng nhập",
+    "Xoá token lưu đĩa của bản cũ khi khởi động",
+    "Giữ các thay đổi 0.3.0: cập nhật trên trang login, trang chủ cũ nhất trước, phản ánh đã xử lý làm mờ, đã hoàn tất màu xám"
   ],
-  "migration": "Bản 0.2.0–0.2.5 cài đè được 0.3.0; người dùng 0.1.8 phải gỡ app trước. Cần chép src/RecordService.php lên host để có thống kê, sắp xếp mới và tìm kiếm mở rộng.",
+  "migration": "Bản 0.3.0 cài đè được 0.3.1; người dùng 0.1.8 phải gỡ app trước. Không cần thay đổi máy chủ.",
   "publishedAt": "2026-12-15"
 }
