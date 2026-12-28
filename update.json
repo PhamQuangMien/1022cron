@@ -1,16 +1,18 @@
 {
-  "versionCode": 17,
-  "versionName": "0.3.1",
+  "versionCode": 18,
+  "versionName": "0.4.0",
   "packageId": "vn.tphcm.pakn.field",
-  "artifactName": "PAKN-HienTruong-0.3.1.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.3.1/PAKN-HienTruong-0.3.1.apk",
-  "sha256": "a24505df1a55435133fbc7da52a5d0b21e207278b3f0c6ab45e1142bb39a9bec",
+  "artifactName": "PAKN-HienTruong-0.4.0.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.4.0/PAKN-HienTruong-0.4.0.apk",
+  "sha256": "2958ed995d7453d4bc06faecf80dd30444af9acb3d2973c921a74fd6fb852001",
   "minSupportedVersionCode": 10,
   "changelog": [
-    "Phiên đăng nhập chỉ giữ trong bộ nhớ; thoát app mở lại phải đăng nhập",
-    "Xoá token lưu đĩa của bản cũ khi khởi động",
-    "Giữ các thay đổi 0.3.0: cập nhật trên trang login, trang chủ cũ nhất trước, phản ánh đã xử lý làm mờ, đã hoàn tất màu xám"
+    "Đổi tên ứng dụng thành 1022 HIMC",
+    "Thêm Ghi nhớ đăng nhập: token mã hoá bằng Android Keystore, không lưu mật khẩu",
+    "Sửa treo ở bước Đang cài đặt khi cập nhật bằng PackageInstaller",
+    "Làm lại hộp thoại Ý kiến của giám sát: mã phản ánh, ý kiến hiện tại, ô nhập và nút rõ ràng",
+    "Giữ các thay đổi 0.3.x: cập nhật trên trang login, trang chủ cũ nhất trước, đã xử lý làm mờ, đã hoàn tất màu xám"
   ],
-  "migration": "Bản 0.3.0 cài đè được 0.3.1; người dùng 0.1.8 phải gỡ app trước. Không cần thay đổi máy chủ.",
-  "publishedAt": "2026-12-15"
+  "migration": "Bản 0.3.0/0.3.1 cài đè được 0.4.0; người dùng 0.1.8 phải gỡ app trước. Không cần thay đổi máy chủ.",
+  "publishedAt": "2026-12-28"
 }
