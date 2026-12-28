@@ -2,15 +2,15 @@
 
 Ứng dụng hiện trường nội bộ dành cho cán bộ xử lý phản ánh kiến nghị theo địa bàn.
 
-**Tải bản 0.4.0:**
-[PAKN-HienTruong-0.4.0.apk](https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.4.0/PAKN-HienTruong-0.4.0.apk)
+**Tải bản 0.4.1:**
+[PAKN-HienTruong-0.4.1.apk](https://github.com/PhamQuangMien/1022cron/releases/download/android-v0.4.1/PAKN-HienTruong-0.4.1.apk)
 
 Link luôn trỏ bản mới nhất (tên tệp ổn định):
 [PAKN-HienTruong.apk](https://github.com/PhamQuangMien/1022cron/releases/latest/download/PAKN-HienTruong.apk)
 
 Yêu cầu Android 8.0 trở lên. Đăng nhập bằng tài khoản do quản trị viên cấp.
 
-> **Lưu ý nâng cấp:** bản 0.3.0/0.3.1 cài đè được 0.4.0. Nếu đang dùng bản 0.1.8,
+> **Lưu ý nâng cấp:** bản 0.3.0/0.3.1 cài đè được 0.4.1. Nếu đang dùng bản 0.1.8,
 > hãy gửi hết cập nhật đang chờ rồi gỡ app cũ trước khi cài.
 
 ## Tính năng
